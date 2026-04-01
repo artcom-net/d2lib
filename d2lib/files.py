@@ -103,6 +103,7 @@ class _D2File(object):
                     if item.code == 'jew':
                         socketed_item.magic_attrs.extend(item.magic_attrs)
                         socketed_item.socketed_items.append(item)
+                        items_count -= 1
                         continue
                     raise ItemParseError(f'Unknown item: {item.code}')
 
